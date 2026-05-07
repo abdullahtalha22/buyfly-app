@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "243847766477",
+    "project_id": "buyfly-shop-cb20d",
+    "storage_bucket": "buyfly-shop-cb20d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243847766477:android:2111a15085c643c7442484",
+        "android_client_info": {
+          "package_name": "com.example.buyfly_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243847766477-9svja8skq3h84svp7759epkc1eqvp3vq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIc3gDUthOj41OrfY18EBGtE3b722hagM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243847766477-9svja8skq3h84svp7759epkc1eqvp3vq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243847766477:android:c8ea07f4850c193e442484",
+        "android_client_info": {
+          "package_name": "com.example.buyfly_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243847766477-58t6grkgd1cfcuntnvj3s57oeuf14ls2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.buyfly_app",
+            "certificate_hash": "48512985d05ced687a44fdff0871aba544a4d9e5"
+          }
+        },
+        {
+          "client_id": "243847766477-9svja8skq3h84svp7759epkc1eqvp3vq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIc3gDUthOj41OrfY18EBGtE3b722hagM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243847766477-9svja8skq3h84svp7759epkc1eqvp3vq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
